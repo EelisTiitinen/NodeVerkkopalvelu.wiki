@@ -14,3 +14,5 @@ Tehdään Githubiin repositorio ja kloonataan se paikalliselle koneelle. Alustet
 * `app.js` varsinainen palvelinohjelma
 * `public`-kansio CSS, selainpään JavaScript sekä kuvat ja kuvakkeet tänne omiin alikansioihinsa
 * `views`-kansio sivuja ja sivupohjia varten, alikansiot `layouts` ja `partials`
+
+![Kansiorakenne](https://github.com/EelisTiitinen/NodeVerkkopalvelu/blob/main/docs/pictures/kansiorakenne.png)
