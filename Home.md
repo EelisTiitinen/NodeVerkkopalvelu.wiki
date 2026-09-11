@@ -24,3 +24,5 @@ Sovelluskehityksen aikana muutoksia tehdään paljon, jolloin kannattaa automati
 ```shell
 npm install -g nodemon
 ```
+
+Asennuksen jälkeen sovellus käynnistetään komennolla `nodemon app`.
