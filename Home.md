@@ -16,3 +16,11 @@ Tehdään Githubiin repositorio ja kloonataan se paikalliselle koneelle. Alustet
 * `views`-kansio sivuja ja sivupohjia varten, alikansiot `layouts` ja `partials`
 
 ![Kansiorakenne](https://github.com/EelisTiitinen/NodeVerkkopalvelu/blob/main/docs/pictures/kansiorakenne.png)
+
+## Sovelluksen ajaminen
+Sovelluksen voi käynnistää Visual Studio Coden komentokehotteesta (terminaalista) komennolla `node app.js`.
+Sovelluskehityksen aikana muutoksia tehdään paljon, jolloin kannattaa automatisoida palvelimen uudelleenkäynnistys. Sen voi tehdä asentamalla **nodemon**-sovellus komennolla:
+
+```shell
+npm install -g nodemon
+```
